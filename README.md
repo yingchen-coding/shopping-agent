@@ -74,4 +74,4 @@ member data ships with this project — see
 
 ## License
 
-MIT — see `LICENSE`.
+MIT + NO CLAUDE License (MITNC-1.0) — see `LICENSE`.
